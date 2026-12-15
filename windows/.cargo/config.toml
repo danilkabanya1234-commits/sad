@@ -1,0 +1,9 @@
+# Cross-compilation to Windows x64 (GNU toolchain) from Linux.
+# Reused from dynamic-island/.cargo/config.toml.
+# Requires: mingw-w64 installed (x86_64-w64-mingw32-gcc on PATH)
+# and the rustup target: rustup target add x86_64-pc-windows-gnu
+# Static CRT (+crt-static) keeps the .exe self-contained: no libgcc/libwinpthread DLLs.
+
+[target.x86_64-pc-windows-gnu]
+linker = "x86_64-w64-mingw32-gcc"
+rustflags = ["-C", "target-feature=+crt-static"]
