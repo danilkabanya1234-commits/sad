@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tablet Screen</string>
+    <string name="searching">Поиск ПК в сети…</string>
+    <string name="no_pcs_found">ПК не найдены. Проверьте, что EXE запущен, и нажмите «Обновить».</string>
+    <string name="found_pcs">Найдено ПК: %1$d</string>
+    <string name="ip_hint">IP-адрес ПК</string>
+    <string name="connect_manual">Подключиться по IP</string>
+    <string name="refresh">Обновить</string>
+    <string name="enter_ip">Введите IP-адрес</string>
+    <string name="invalid_ip">Некорректный IP-адрес</string>
+    <string name="connecting_to">Подключение к %1$s…</string>
+    <string name="no_response_from">Нет ответа от %1$s</string>
+    <string name="connection_lost">Соединение потеряно</string>
+    <string name="find_again">Найти снова</string>
+</resources>
